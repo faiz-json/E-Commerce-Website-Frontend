@@ -1,0 +1,30 @@
+@media screen and (max-width:1000px){
+    body{
+        background-color:beige;
+        overflow: scroll;
+    }
+nav{
+    flex-direction: column;
+}
+.logo{
+    justify-content: center;
+    margin:12px 0px;
+}
+nav ul{
+    justify-content: center;
+    height: 34px;
+}
+.search{
+    justify-content: center;
+}
+.search input{
+    margin: 12px 16px;
+}
+ /* .slider{
+    height: 23vh;;
+} */
+/* .card-item img{
+    overflow: scroll;
+} */
+ 
+}
